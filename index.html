@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#087f83">
+
+    <title>Gaza Environmental Health</title>
+
+    <link rel="stylesheet" href="/style.css">
+
+    <script defer src="/app.js"></script>
+</head>
+
+<body>
+
+    <!-- Login Interface -->
+
+    <main id="loginView" class="login-view">
+
+        <div class="login-shell">
+
+            <!-- Medical Background Elements -->
+
+            <div class="orb orb-one" aria-hidden="true">♡</div>
+
+            <div class="orb orb-two" aria-hidden="true">✚</div>
+
+            <div class="orb orb-three" aria-hidden="true">⌁</div>
+
+            <div class="pulse-line" aria-hidden="true"></div>
+
+            <!-- Project Identity -->
+
+            <header class="login-top">
+
+                <div class="brand">
+
+                    <div class="brand-mark">✚</div>
+
+                    <div>
+
+                        <strong>الرصد الصحي البيئي</strong>
+
+                        <small>GAZA ENVIRONMENTAL HEALTH</small>
+
+                    </div>
+
+                </div>
+
+                <span class="access-label">
+                    بوابة آمنة
+                </span>
+
+            </header>
+
+            <!-- Login Card -->
+
+            <div class="login-content">
+
+                <section class="login-card">
+
+                    <div class="card-symbol">✚</div>
+
+                    <h2>مرحبًا بك</h2>
+
+                    <p class="sub">
+                        سجّل الدخول بحسابك المعتمد
+                    </p>
+
+                    <form id="loginForm">
+
+                        <label for="email">
+                            البريد الإلكتروني
+                        </label>
+
+                        <input
+                            id="email"
+                            type="email"
+                            autocomplete="username"
+                            placeholder="name@example.com"
+                            required
+                            dir="ltr"
+                        >
+
+                        <label for="password">
+                            كلمة المرور
+                        </label>
+
+                        <div class="password-wrap">
+
+                            <input
+                                id="password"
+                                type="password"
+                                autocomplete="current-password"
+                                placeholder="••••••••"
+                                required
+                                dir="ltr"
+                            >
+
+                            <button
+                                type="button"
+                                id="passwordToggle"
+                                class="password-toggle"
+                                aria-label="إظهار كلمة المرور"
+                            >
+                                إظهار
+                            </button>
+
+                        </div>
+
+                        <button
+                            type="submit"
+                            class="primary login-submit"
+                        >
+
+                            تسجيل الدخول
+
+                            <span>←</span>
+
+                        </button>
+
+                        <p
+                            id="loginError"
+                            class="message"
+                            role="alert"
+                        ></p>
+
+                    </form>
+
+                    <div
+                        id="demoNotice"
+                        class="demo-notice"
+                        hidden
+                    ></div>
+
+                    <p class="login-note">
+                        الحسابات تُمنح من مسؤول النظام فقط.
+                    </p>
+
+                </section>
+
+            </div>
+
+            <footer class="login-footer">
+
+                Cloud-Based Environmental Health Monitoring System
+
+                <span>UCAS · Cloud Computing</span>
+
+            </footer>
+
+        </div>
+
+    </main>
+
+    <!-- Authenticated Application -->
+
+    <div id="appView" hidden>
+
+        <header class="topbar">
+
+            <div class="topbar-inner">
+
+                <div class="brand">
+
+                    <div class="brand-mark">✚</div>
+
+                    <div>
+
+                        <strong>الرصد الصحي البيئي</strong>
+
+                        <small>
+                            ENVIRONMENTAL HEALTH · GAZA
+                        </small>
+
+                    </div>
+
+                </div>
+
+                <div class="account">
+
+                    <span id="userRole"></span>
+
+                    <button
+                        id="logoutBtn"
+                        class="outline"
+                    >
+                        تسجيل الخروج
+                    </button>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <div class="app-shell">
+
+            <!-- Navigation Based on User Role -->
+
+            <aside class="sidebar">
+
+                <div class="sidebar-brand">
+
+                    <div class="card-symbol">✚</div>
+
+                    <strong>Gaza Health</strong>
+
+                </div>
+
+                <nav class="nav" id="nav"></nav>
+
+            </aside>
+
+            <!-- Main Dashboard and Reports -->
+
+            <section class="workspace-main">
+
+                <div class="prototype">
+
+                    <span class="status-dot"></span>
+
+                    نموذج أكاديمي — بيانات اصطناعية فقط
+
+                    <span id="connection"></span>
+
+                </div>
+
+                <main
+                    id="content"
+                    tabindex="-1"
+                ></main>
+
+                <footer class="app-footer">
+
+                    Gaza Environmental Health · UCAS
+
+                </footer>
+
+            </section>
+
+        </div>
+
+    </div>
+
+    <!-- System Notifications -->
+
+    <div
+        id="toast"
+        class="toast"
+        role="status"
+        hidden
+    ></div>
+
+</body>
+
+</html>
