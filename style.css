@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap');
+
 :root {
     --teal: #149E9D;
     --dark-teal: #126A70;
@@ -7,6 +9,7 @@
     --text: #20383D;
     --muted: #71868A;
     --border: #D6E6E5;
+    font-family: 'IBM Plex Sans Arabic', Arial, sans-serif;
 }
 
 * {
@@ -15,13 +18,18 @@
 
 body {
     margin: 0;
-    font-family: Tahoma, Arial, sans-serif;
+    font-family: 'IBM Plex Sans Arabic', Arial, sans-serif;
     background: var(--background);
     color: var(--text);
+    font-weight: 400;
     line-height: 1.6;
 }
 
-button, input, select {
+h1, h2, h3 {
+    font-weight: 700;
+}
+
+button, input, select, textarea {
     font: inherit;
 }
 
@@ -46,22 +54,18 @@ select:focus-visible {
     display: none !important;
 }
 
-/* ===================================
-   LOGIN INTERFACE
-=================================== */
+/* LOGIN INTERFACE */
 
 .login-view {
     min-height: 100vh;
     display: grid;
     place-items: center;
     padding: 35px;
-    background:
-        radial-gradient(
-            circle at 90% 0%,
-            #AFE3E4,
-            transparent 45%
-        ),
-        #EDF4F5;
+    background: radial-gradient(
+        circle at 90% 0%,
+        #AFE3E4,
+        transparent 45%
+    ), #EDF4F5;
 }
 
 .login-shell {
@@ -72,18 +76,14 @@ select:focus-visible {
     min-height: 740px;
     border-radius: 30px;
     padding: 32px 45px;
-
     background: linear-gradient(
         135deg,
         #08717D,
         #2C9FA6 50%,
         #76D8D4 100%
     );
-
     color: white;
-
     box-shadow: 0 22px 65px #23646C33;
-
     display: flex;
     flex-direction: column;
 }
@@ -96,33 +96,26 @@ select:focus-visible {
     border-radius: 50%;
     bottom: -670px;
     left: -8%;
-
     background: linear-gradient(
         135deg,
         #D8FFFA88,
         #FFFFFF11
     );
-
     z-index: -1;
 }
-
-/* Floating Medical Symbols */
 
 .orb {
     position: absolute;
     display: grid;
     place-items: center;
     border-radius: 50%;
-
     background: radial-gradient(
         circle at 35% 25%,
         #DBFFFF66,
         #FFFFFF05 80%
     );
-
     border: 1px solid #FFFFFF55;
     box-shadow: inset 0 0 35px #FFFFFF22;
-
     color: #E9FFFFCC;
     font-size: 65px;
     z-index: -1;
@@ -150,8 +143,6 @@ select:focus-visible {
     bottom: 20%;
 }
 
-/* Heartbeat line */
-
 .pulse-line {
     position: absolute;
     width: 100%;
@@ -159,7 +150,6 @@ select:focus-visible {
     bottom: 60px;
     left: 0;
     background: #E5FFFFAA;
-
     clip-path: polygon(
         0 52%, 12% 52%, 13% 35%,
         14% 68%, 15% 52%, 59% 52%,
@@ -172,7 +162,6 @@ select:focus-visible {
         59% 54%, 15% 54%, 14% 72%,
         13% 39%, 12% 54%, 0 54%
     );
-
     z-index: -1;
 }
 
@@ -205,6 +194,7 @@ select:focus-visible {
 .brand strong {
     display: block;
     font-size: 19px;
+    font-weight: 700;
 }
 
 .brand small {
@@ -230,24 +220,18 @@ select:focus-visible {
     padding: 42px 0;
 }
 
-/* Glass Login Card */
-
 .login-card {
     width: 100%;
     max-width: 500px;
     padding: 45px;
-
     background: linear-gradient(
         140deg,
         #FFFFFFF2,
         #E8FAF8DD
     );
-
     border: 1px solid #FFFFFFCC;
     border-radius: 26px;
-
     box-shadow: 0 18px 55px #00424A30;
-
     backdrop-filter: blur(14px);
     color: var(--text);
 }
@@ -258,10 +242,8 @@ select:focus-visible {
     border-radius: 20px;
     background: #D5EFEB;
     color: var(--teal);
-
     display: grid;
     place-items: center;
-
     margin: 0 auto;
     font-size: 36px;
 }
@@ -269,6 +251,7 @@ select:focus-visible {
 .login-card h2 {
     text-align: center;
     font-size: 30px;
+    font-weight: 700;
     margin: 15px 0 0;
 }
 
@@ -286,7 +269,7 @@ select:focus-visible {
 .login-card label {
     display: block;
     font-size: 14px;
-    font-weight: bold;
+    font-weight: 600;
     color: var(--dark-teal);
     margin: 18px 0 7px;
 }
@@ -296,7 +279,6 @@ select {
     width: 100%;
     padding: 14px;
     min-height: 49px;
-
     color: var(--text);
     background: #F1F7F7;
     border: 1px solid #CADFDE;
@@ -327,13 +309,11 @@ select {
         #087F83,
         #15AB9F
     );
-
     color: white;
     border: none;
     border-radius: 12px;
     padding: 13px 22px;
-    font-weight: bold;
-
+    font-weight: 600;
     box-shadow: 0 5px 15px #087F8322;
 }
 
@@ -373,9 +353,7 @@ select {
     font-size: 12px;
 }
 
-/* ===================================
-   DASHBOARD HEADER
-=================================== */
+/* DASHBOARD HEADER */
 
 .topbar {
     background: linear-gradient(
@@ -383,7 +361,6 @@ select {
         #075F68,
         #15998E
     );
-
     color: white;
     padding: 19px 25px;
 }
@@ -408,15 +385,12 @@ select {
     padding: 8px 16px;
 }
 
-/* ===================================
-   DASHBOARD LAYOUT
-=================================== */
+/* DASHBOARD LAYOUT */
 
 .app-shell {
     max-width: 1450px;
     margin: auto;
     padding: 25px;
-
     display: grid;
     grid-template-columns: 240px minmax(0, 1fr);
     gap: 22px;
@@ -427,14 +401,12 @@ select {
     padding: 25px 15px;
     min-height: 650px;
     border-radius: 22px;
-
     background: linear-gradient(
         160deg,
         #235D60,
         #2A8982 60%,
         #4FC4AE
     );
-
     color: white;
     box-shadow: 0 10px 30px #245F6020;
 }
@@ -457,6 +429,7 @@ select {
 
 .sidebar-brand strong {
     font-size: 19px;
+    font-weight: 700;
 }
 
 .nav {
@@ -472,7 +445,7 @@ select {
     border-radius: 12px;
     padding: 14px 12px;
     text-align: right;
-    font-weight: bold;
+    font-weight: 600;
 }
 
 .nav button:hover,
@@ -498,10 +471,8 @@ select {
     width: 9px;
     height: 9px;
     border-radius: 50%;
-
     display: inline-block;
     flex: none;
-
     background: #24BDA3;
     box-shadow: 0 0 0 4px #24BDA325;
 }
@@ -515,10 +486,8 @@ select {
     justify-content: space-between;
     align-items: center;
     gap: 20px;
-
     padding: 22px;
     margin-bottom: 20px;
-
     background: #FFFFFFCB;
     border-radius: 18px;
     border: 1px solid var(--border);
@@ -526,17 +495,18 @@ select {
 
 .page-head h1 {
     font-size: 27px;
+    font-weight: 700;
     color: var(--dark-teal);
     margin: 0;
 }
 
 .page-head p {
     color: var(--muted);
-    font-size: 13px;
+    font-size: 14px;
     margin: 6px 0 0;
 }
 
-/* Statistics Cards */
+/* STATISTICS CARDS */
 
 .grid-stats {
     display: grid;
@@ -551,13 +521,13 @@ select {
     border: 1px solid var(--border);
     border-top: 4px solid var(--teal);
     padding: 25px;
-
     box-shadow: 0 8px 20px #235D6009;
 }
 
 .stat strong {
     display: block;
     font-size: 36px;
+    font-weight: 700;
     color: #087D79;
     line-height: 1.3;
 }
@@ -567,7 +537,7 @@ select {
     color: var(--muted);
 }
 
-/* Research Charts */
+/* RESEARCH CHARTS */
 
 .charts {
     display: grid;
@@ -584,7 +554,8 @@ select {
 
 .chart h2 {
     color: var(--dark-teal);
-    font-size: 17px;
+    font-size: 18px;
+    font-weight: 700;
     margin: 0 0 20px;
 }
 
@@ -595,7 +566,7 @@ select {
 .bar-label {
     display: flex;
     justify-content: space-between;
-    font-size: 13px;
+    font-size: 14px;
     margin-bottom: 6px;
 }
 
@@ -613,14 +584,11 @@ select {
         #41CDB7,
         #087E82
     );
-
     border-radius: 20px;
     transition: width 0.5s ease;
 }
 
-/* ===================================
-   HEALTH REPORT FORM
-=================================== */
+/* HEALTH REPORT FORM */
 
 .report-form {
     max-width: 850px;
@@ -632,7 +600,6 @@ select {
     border-radius: 23px;
     padding: 25px;
     margin-bottom: 18px;
-
     border: 1px solid #D6E9E7;
     box-shadow: 0 7px 22px #255D5E0B;
 }
@@ -646,6 +613,7 @@ select {
 
 .section-heading h2 {
     font-size: 19px;
+    font-weight: 700;
     color: var(--dark-teal);
     margin: 0;
 }
@@ -658,7 +626,7 @@ select {
     place-items: center;
     background: #E0F5F1;
     color: var(--teal);
-    font-weight: bold;
+    font-weight: 700;
 }
 
 .section-card fieldset {
@@ -670,7 +638,7 @@ select {
 
 .section-card legend {
     font-size: 15px;
-    font-weight: bold;
+    font-weight: 600;
     margin-bottom: 10px;
 }
 
@@ -684,21 +652,16 @@ select {
     grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
-/* Interactive Selection Cards */
-
 .choice {
     display: flex;
     align-items: center;
     gap: 10px;
-
     min-height: 55px;
     padding: 13px;
     cursor: pointer;
-
     border: 2px solid transparent;
     border-radius: 13px;
     background: #EDF3F5;
-
     font-size: 14px;
     transition: 0.2s ease;
 }
@@ -742,12 +705,10 @@ select {
     display: flex;
     align-items: flex-start;
     gap: 12px;
-
     background: #E8F8F2;
     border: 1px solid #CCE8DB;
     border-radius: 12px;
     padding: 16px;
-
     font-size: 14px;
 }
 
@@ -774,11 +735,10 @@ select {
     border: 1px solid var(--border);
     border-radius: 11px;
     padding: 11px 18px;
+    font-weight: 500;
 }
 
-/* ===================================
-   RECORD MANAGEMENT
-=================================== */
+/* RECORD MANAGEMENT */
 
 .table-card {
     overflow: auto;
@@ -793,11 +753,10 @@ table {
     width: 100%;
     min-width: 750px;
     text-align: right;
-    font-size: 13px;
+    font-size: 14px;
 }
 
-th,
-td {
+th, td {
     border-bottom: 1px solid #E5EFEF;
     padding: 13px 10px;
     vertical-align: top;
@@ -806,6 +765,7 @@ td {
 th {
     color: var(--dark-teal);
     background: #E6F6F3;
+    font-weight: 600;
 }
 
 tr:hover td {
@@ -850,23 +810,19 @@ tr:hover td {
     color: var(--muted);
 }
 
-/* Notifications */
+/* NOTIFICATIONS */
 
 .toast {
     position: fixed;
     bottom: 25px;
     left: 50%;
     transform: translateX(-50%);
-
     width: max-content;
     max-width: 90%;
-
     padding: 14px 25px;
     border-radius: 12px;
-
     background: #106F6A;
     color: white;
-
     box-shadow: 0 10px 24px #00000022;
     z-index: 100;
     font-size: 14px;
@@ -884,9 +840,7 @@ tr:hover td {
     padding: 25px 0 10px;
 }
 
-/* ===================================
-   RESPONSIVE DESIGN
-=================================== */
+/* RESPONSIVE DESIGN */
 
 @media (max-width: 1000px) {
 
